@@ -3,6 +3,9 @@ TRANSLATION (translation/be.jsonl, Belarusian_P.pak)
 https://creativecommons.org/licenses/by-sa/4.0/legalcode
 The license covers the translator's own work only, not the original game.
 
+FONTS (fonts/, Belarusian_P.pak) - SIL Open Font License 1.1, see installer/OFL.txt
+BE Note: modified PT Serif (c) 2010 ParaType Ltd. BE Title: modified Cormorant Unicase (c) 2015 The Cormorant Project Authors.
+
 CODE (installer/, tools/) - MIT License
 Copyright (c) 2026 mashninski
 

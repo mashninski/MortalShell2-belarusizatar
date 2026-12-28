@@ -8,9 +8,14 @@ INSTALL
 
 WHAT IS CHANGED
 Three files named Belarusian_P are added to MortalShell2\Content\Paks\~mods. Game files and saves are not changed.
+More readable fonts are installed together with the text.
 The language name is stored in a game file, so the installer builds a modified copy on your computer.
+
+UPDATE
+Run Install.bat from the new archive: it replaces the old version.
 
 UNINSTALL
 Double-click Uninstall.bat.
 
 Unofficial fan translation.
+Fonts: SIL OFL 1.1 (OFL.txt).

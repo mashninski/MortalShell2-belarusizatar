@@ -4,7 +4,7 @@
 
 **Аўтар перакладу:** mashninski · Telegram: [t.me/mashninski](https://t.me/mashninski)
 
-**Вэрсія перакладу:** 1.0 · **Гульня:** Steam build 27498299, Windows · **[⬇️ Спампаваць](https://github.com/mashninski/MortalShell2-belarusizatar/releases/latest/download/MortalShell2-Belarusian-v1.0.zip)** (475 КБ)
+**Вэрсія перакладу:** 1.1 · **Гульня:** Steam build 27498299, Windows · **[⬇️ Спампаваць](https://github.com/mashninski/MortalShell2-belarusizatar/releases/latest/download/MortalShell2-Belarusian-v1.1.zip)** (777 КБ)
 
 <br>
 
@@ -18,7 +18,7 @@
 
 ### Што зьмяняецца ў папцы гульні
 
-У `MortalShell2\Content\Paks\~mods` дадаюцца тры файлы `Belarusian_P`. Файлы гульні і захаваньні не мяняюцца. Назва мовы ў мэню ляжыць у файле самой гульні, таму ўсталёўшчык зьбірае зьмененую копію на тваім кампутары.
+У `MortalShell2\Content\Paks\~mods` дадаюцца тры файлы `Belarusian_P`. Файлы гульні і захаваньні не мяняюцца. Разам з тэкстам ставяцца чытэльнейшыя шрыфты: літары шчыльнейшыя, загалоўкі і падказкі большыя. Назва мовы ў мэню ляжыць у файле самой гульні, таму ўсталёўшчык зьбірае зьмененую копію на тваім кампутары.
 
 <br>
 
@@ -28,6 +28,12 @@
 - **«Доступ забаронены».** Запусьці `Install.bat` ад імя адміністратара.
 - **У мэню засталося «РУССКИЙ».** Выберы гэты пункт: тэкст усё адно будзе беларускі.
 - **Пасьля абнаўленьня частка тэксту па-ангельску.** Гэта новыя радкі, іх дадасьць наступная вэрсія.
+
+<br>
+
+### Як абнавіць
+
+Зачыні гульню і запусьці `Install.bat` з новага архіва. Старая вэрсія заменіцца сама.
 
 <br>
 
@@ -71,14 +77,14 @@ Game files and saves are not changed. Uninstall: `Uninstall.bat`, Russian comes 
 
 ### Пра праект
 
-Пераклад зроблены з ангельскай і вычытаны, словы зьвераныя са слоўнікам. Правапіс: «Беларускі клясычны правапіс. Збор правілаў» (2005).
+Пераклад зроблены з ангельскай і вычытаны, словы зьвераныя са слоўнікам. Тэрміналёгія абапіраецца на «[Дапаможнік для перакладчыкаў фэнтэзі](https://docs.google.com/document/d/1UXVF6uktrqd1EcK4CvzN9iXP7y7oxuxtvQg0EbRbygg/)» (вэрсія 0.5, CC BY-SA 4.0). Правапіс: «Беларускі клясычны правапіс. Збор правілаў» (2005).
 
-`translation/be.jsonl` — пераклад (ключы і хэшы радкоў → беларускі тэкст), `installer/` — усталёўшчык, `tools/release.py` — зборка архіва (`python tools/release.py 1.0`). Файлаў, шрыфтоў і малюнкаў гульні тут няма.
+`translation/be.jsonl` — пераклад (ключы і хэшы радкоў → беларускі тэкст), `fonts/` — шрыфты, `installer/` — усталёўшчык, `tools/release.py` — зборка архіва (`python tools/release.py 1.1`). Файлаў і малюнкаў гульні тут няма.
 
 <br>
 
 ### Ліцэнзіі
 
-Пераклад — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), код — MIT ([LICENSE.md](LICENSE.md)).
+Пераклад — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), код — MIT ([LICENSE.md](LICENSE.md)). Шрыфты BE Note (зьменены PT Serif, ParaType) і BE Title (зьменены Cormorant Unicase, The Cormorant Project Authors) — [SIL OFL 1.1](installer/OFL.txt).
 
 Mortal Shell II © 2026 Playstack and Cold Symmetry. This is an unofficial fan work, not affiliated with or endorsed by the rights holders. Патрэбная ўласная копія гульні. **Гэты пераклад будзе выдалены на першую ж просьбу праваўладальнікаў. / This translation will be removed at the rights holders' first request.**
