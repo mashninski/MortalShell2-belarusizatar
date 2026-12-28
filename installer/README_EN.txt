@@ -13,4 +13,4 @@ The language name is stored in a game file, so the installer builds a modified c
 UNINSTALL
 Double-click Uninstall.bat.
 
-Unofficial fan translation made with the help of AI.
+Unofficial fan translation.
